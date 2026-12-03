@@ -1,0 +1,636 @@
+{
+  "syncedAt": "2026-12-03T15:35:02.475Z",
+  "sources": {
+    "quicksim": [
+      "../QuickSim/backend/artifacts/benchmarks.json",
+      "../QuickSim/backend/artifacts/e2e_evaluation.json",
+      "../QuickSim/backend/artifacts/locust_interactive_stats.csv",
+      "../QuickSim/backend/artifacts/locust_mixed_stats.csv"
+    ],
+    "sqlpilot": [
+      "../SQLPilot/backend/artifacts/eval_report.json",
+      "../SQLPilot/backend/artifacts/locust_stats.csv"
+    ]
+  },
+  "quicksim": {
+    "benchmarks": [
+      {
+        "num_paths": 10000,
+        "naive_ms": 56039.33,
+        "naive_extrapolated": false,
+        "numba_ms": 280.5,
+        "speedup_x": 199.78,
+        "naive_breach_prob": 0.64438,
+        "numba_breach_prob": 0.64546,
+        "orders_simulated": 14500595
+      },
+      {
+        "num_paths": 100000,
+        "naive_ms": 559158.5,
+        "naive_extrapolated": true,
+        "numba_ms": 2850.98,
+        "speedup_x": 196.13,
+        "naive_breach_prob": 0.64438,
+        "numba_breach_prob": 0.64549,
+        "orders_simulated": 145009749
+      },
+      {
+        "num_paths": 500000,
+        "naive_ms": 2807624,
+        "naive_extrapolated": true,
+        "numba_ms": 14521.24,
+        "speedup_x": 193.35,
+        "naive_breach_prob": 0.64438,
+        "numba_breach_prob": 0.64526,
+        "orders_simulated": 724993224
+      }
+    ],
+    "training": {
+      "model_name": "lgbm_isotonic_plus_pytorch_quantile",
+      "version": "v1-3840",
+      "num_samples": 3840,
+      "ece_before": 0.00856,
+      "ece_after": 0.00334,
+      "brier_before": 0.00114,
+      "brier_after": 0.001118,
+      "rmse_breach": 0.03344,
+      "pinball_loss": 0.13087,
+      "reliability_before": [
+        {
+          "bin_low": 0,
+          "bin_high": 0.1,
+          "mean_predicted": 0.0414,
+          "mean_empirical": 0.0388,
+          "count": 202
+        },
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "mean_predicted": 0.1449,
+          "mean_empirical": 0.138,
+          "count": 119
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.3,
+          "mean_predicted": 0.2486,
+          "mean_empirical": 0.2325,
+          "count": 52
+        },
+        {
+          "bin_low": 0.3,
+          "bin_high": 0.4,
+          "mean_predicted": 0.3554,
+          "mean_empirical": 0.3589,
+          "count": 42
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "mean_predicted": 0.4535,
+          "mean_empirical": 0.4728,
+          "count": 58
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6,
+          "mean_predicted": 0.5455,
+          "mean_empirical": 0.5622,
+          "count": 49
+        },
+        {
+          "bin_low": 0.6,
+          "bin_high": 0.7,
+          "mean_predicted": 0.6579,
+          "mean_empirical": 0.6764,
+          "count": 45
+        },
+        {
+          "bin_low": 0.7,
+          "bin_high": 0.8,
+          "mean_predicted": 0.7507,
+          "mean_empirical": 0.7616,
+          "count": 65
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "mean_predicted": 0.8491,
+          "mean_empirical": 0.8554,
+          "count": 104
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1,
+          "mean_predicted": 0.9203,
+          "mean_empirical": 0.9234,
+          "count": 32
+        }
+      ],
+      "reliability_after": [
+        {
+          "bin_low": 0,
+          "bin_high": 0.1,
+          "mean_predicted": 0.0424,
+          "mean_empirical": 0.0431,
+          "count": 219
+        },
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "mean_predicted": 0.1478,
+          "mean_empirical": 0.1464,
+          "count": 107
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.3,
+          "mean_predicted": 0.2466,
+          "mean_empirical": 0.2394,
+          "count": 47
+        },
+        {
+          "bin_low": 0.3,
+          "bin_high": 0.4,
+          "mean_predicted": 0.358,
+          "mean_empirical": 0.3589,
+          "count": 42
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "mean_predicted": 0.4612,
+          "mean_empirical": 0.4735,
+          "count": 59
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6,
+          "mean_predicted": 0.556,
+          "mean_empirical": 0.5616,
+          "count": 46
+        },
+        {
+          "bin_low": 0.6,
+          "bin_high": 0.7,
+          "mean_predicted": 0.6618,
+          "mean_empirical": 0.6742,
+          "count": 45
+        },
+        {
+          "bin_low": 0.7,
+          "bin_high": 0.8,
+          "mean_predicted": 0.7519,
+          "mean_empirical": 0.7554,
+          "count": 63
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "mean_predicted": 0.8519,
+          "mean_empirical": 0.8512,
+          "count": 104
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1,
+          "mean_predicted": 0.9209,
+          "mean_empirical": 0.9225,
+          "count": 36
+        }
+      ],
+      "mlflow_run_id": "c845010e3f754dbaaf4b2d6a79b45f83",
+      "model_dir": "artifacts\\models"
+    },
+    "milpEvaluations": [
+      {
+        "scenario": "uniform_moderate_peak",
+        "city": "bengaluru",
+        "solve_time_ms": 482.09,
+        "moved": 24,
+        "conserved": 277,
+        "before_breach_prob": 0.53105,
+        "after_breach_prob": 0.45679,
+        "sla_reduction_pct": 13.98,
+        "orders_saved_per_hr": 94.5
+      },
+      {
+        "scenario": "uniform_moderate_peak",
+        "city": "chennai",
+        "solve_time_ms": 860.33,
+        "moved": 24,
+        "conserved": 272,
+        "before_breach_prob": 0.51136,
+        "after_breach_prob": 0.44555,
+        "sla_reduction_pct": 12.87,
+        "orders_saved_per_hr": 82.57
+      },
+      {
+        "scenario": "uniform_moderate_peak",
+        "city": "mumbai",
+        "solve_time_ms": 1254.85,
+        "moved": 24,
+        "conserved": 276,
+        "before_breach_prob": 0.47308,
+        "after_breach_prob": 0.40717,
+        "sla_reduction_pct": 13.93,
+        "orders_saved_per_hr": 82.83
+      },
+      {
+        "scenario": "cbd_hotspot_peak",
+        "city": "bengaluru",
+        "solve_time_ms": 617.51,
+        "moved": 24,
+        "conserved": 277,
+        "before_breach_prob": 0.50878,
+        "after_breach_prob": 0.43529,
+        "sla_reduction_pct": 14.44,
+        "orders_saved_per_hr": 91.24
+      },
+      {
+        "scenario": "cbd_hotspot_peak",
+        "city": "chennai",
+        "solve_time_ms": 468.74,
+        "moved": 24,
+        "conserved": 272,
+        "before_breach_prob": 0.4811,
+        "after_breach_prob": 0.41627,
+        "sla_reduction_pct": 13.48,
+        "orders_saved_per_hr": 79.12
+      },
+      {
+        "scenario": "cbd_hotspot_peak",
+        "city": "mumbai",
+        "solve_time_ms": 321.79,
+        "moved": 24,
+        "conserved": 276,
+        "before_breach_prob": 0.44214,
+        "after_breach_prob": 0.36805,
+        "sla_reduction_pct": 16.76,
+        "orders_saved_per_hr": 90.99
+      }
+    ],
+    "locustInteractive": {
+      "aggregated": {
+        "type": "",
+        "name": "Aggregated",
+        "requestCount": 979,
+        "failureCount": 0,
+        "medianMs": 11,
+        "averageMs": 48.13,
+        "minMs": 1.44,
+        "maxMs": 2138.62,
+        "rps": 51.11,
+        "p50Ms": 11,
+        "p95Ms": 130,
+        "p99Ms": 240
+      },
+      "endpoints": [
+        {
+          "type": "GET",
+          "name": "/api/v1/cities",
+          "requestCount": 96,
+          "failureCount": 0,
+          "medianMs": 5,
+          "averageMs": 7.61,
+          "minMs": 2.06,
+          "maxMs": 69.03,
+          "rps": 5.01,
+          "p50Ms": 5,
+          "p95Ms": 22,
+          "p99Ms": 69
+        },
+        {
+          "type": "GET",
+          "name": "/api/v1/model/metrics",
+          "requestCount": 183,
+          "failureCount": 0,
+          "medianMs": 4,
+          "averageMs": 7.71,
+          "minMs": 1.44,
+          "maxMs": 71.17,
+          "rps": 9.55,
+          "p50Ms": 4,
+          "p95Ms": 24,
+          "p99Ms": 70
+        },
+        {
+          "type": "POST",
+          "name": "/api/v1/predict/sla",
+          "requestCount": 222,
+          "failureCount": 0,
+          "medianMs": 87,
+          "averageMs": 91.6,
+          "minMs": 24.07,
+          "maxMs": 256.98,
+          "rps": 11.59,
+          "p50Ms": 87,
+          "p95Ms": 180,
+          "p99Ms": 240
+        },
+        {
+          "type": "POST",
+          "name": "/api/v1/simulations",
+          "requestCount": 102,
+          "failureCount": 0,
+          "medianMs": 86,
+          "averageMs": 200.2,
+          "minMs": 18.61,
+          "maxMs": 2138.62,
+          "rps": 5.32,
+          "p50Ms": 86,
+          "p95Ms": 1500,
+          "p99Ms": 2100
+        },
+        {
+          "type": "GET",
+          "name": "/api/v1/simulations/{run_id}",
+          "requestCount": 97,
+          "failureCount": 0,
+          "medianMs": 13,
+          "averageMs": 18.93,
+          "minMs": 4.96,
+          "maxMs": 141.42,
+          "rps": 5.06,
+          "p50Ms": 13,
+          "p95Ms": 50,
+          "p99Ms": 140
+        },
+        {
+          "type": "GET",
+          "name": "/api/v1/topology",
+          "requestCount": 96,
+          "failureCount": 0,
+          "medianMs": 4,
+          "averageMs": 6.99,
+          "minMs": 1.58,
+          "maxMs": 47.63,
+          "rps": 5.01,
+          "p50Ms": 4,
+          "p95Ms": 18,
+          "p99Ms": 48
+        },
+        {
+          "type": "GET",
+          "name": "/health",
+          "requestCount": 183,
+          "failureCount": 0,
+          "medianMs": 6,
+          "averageMs": 9.38,
+          "minMs": 1.97,
+          "maxMs": 128.28,
+          "rps": 9.55,
+          "p50Ms": 6,
+          "p95Ms": 24,
+          "p99Ms": 68
+        }
+      ]
+    },
+    "locustMixed": {
+      "aggregated": {
+        "type": "",
+        "name": "Aggregated",
+        "requestCount": 214,
+        "failureCount": 0,
+        "medianMs": 130,
+        "averageMs": 754.09,
+        "minMs": 1.91,
+        "maxMs": 16136.71,
+        "rps": 11.66,
+        "p50Ms": 130,
+        "p95Ms": 4200,
+        "p99Ms": 4600
+      },
+      "endpoints": [
+        {
+          "type": "GET",
+          "name": "/api/v1/cities",
+          "requestCount": 25,
+          "failureCount": 0,
+          "medianMs": 65,
+          "averageMs": 362.12,
+          "minMs": 5.49,
+          "maxMs": 2724.14,
+          "rps": 1.36,
+          "p50Ms": 65,
+          "p95Ms": 2700,
+          "p99Ms": 2700
+        },
+        {
+          "type": "GET",
+          "name": "/api/v1/model/metrics",
+          "requestCount": 39,
+          "failureCount": 0,
+          "medianMs": 52,
+          "averageMs": 79.44,
+          "minMs": 1.91,
+          "maxMs": 332.17,
+          "rps": 2.13,
+          "p50Ms": 52,
+          "p95Ms": 220,
+          "p99Ms": 330
+        },
+        {
+          "type": "POST",
+          "name": "/api/v1/optimize/rebalance",
+          "requestCount": 1,
+          "failureCount": 0,
+          "medianMs": 16136.709200000041,
+          "averageMs": 16136.71,
+          "minMs": 16136.71,
+          "maxMs": 16136.71,
+          "rps": 0.05,
+          "p50Ms": 16000,
+          "p95Ms": 16000,
+          "p99Ms": 16000
+        },
+        {
+          "type": "POST",
+          "name": "/api/v1/predict/sla",
+          "requestCount": 53,
+          "failureCount": 0,
+          "medianMs": 580,
+          "averageMs": 1410.89,
+          "minMs": 62.2,
+          "maxMs": 4674.86,
+          "rps": 2.89,
+          "p50Ms": 580,
+          "p95Ms": 4600,
+          "p99Ms": 4700
+        },
+        {
+          "type": "POST",
+          "name": "/api/v1/simulations",
+          "requestCount": 16,
+          "failureCount": 0,
+          "medianMs": 4000,
+          "averageMs": 2271.65,
+          "minMs": 64.81,
+          "maxMs": 4356.87,
+          "rps": 0.87,
+          "p50Ms": 4000,
+          "p95Ms": 4400,
+          "p99Ms": 4400
+        },
+        {
+          "type": "GET",
+          "name": "/api/v1/simulations/{run_id}",
+          "requestCount": 16,
+          "failureCount": 0,
+          "medianMs": 110,
+          "averageMs": 213.26,
+          "minMs": 19.68,
+          "maxMs": 723.76,
+          "rps": 0.87,
+          "p50Ms": 110,
+          "p95Ms": 720,
+          "p99Ms": 720
+        },
+        {
+          "type": "GET",
+          "name": "/api/v1/topology",
+          "requestCount": 25,
+          "failureCount": 0,
+          "medianMs": 47,
+          "averageMs": 155.52,
+          "minMs": 2.11,
+          "maxMs": 2639.88,
+          "rps": 1.36,
+          "p50Ms": 47,
+          "p95Ms": 190,
+          "p99Ms": 2600
+        },
+        {
+          "type": "GET",
+          "name": "/health",
+          "requestCount": 39,
+          "failureCount": 0,
+          "medianMs": 69,
+          "averageMs": 376,
+          "minMs": 4.77,
+          "maxMs": 2704.79,
+          "rps": 2.13,
+          "p50Ms": 69,
+          "p95Ms": 2700,
+          "p99Ms": 2700
+        }
+      ]
+    }
+  },
+  "sqlpilot": {
+    "eval": {
+      "generatedAt": "2026-12-02T14:13:34.827651+00:00",
+      "model": "qwen2.5-coder:3b",
+      "provider": "ollama",
+      "totalExamples": 64,
+      "baselineExPct": 48.44,
+      "sqlpilotExPct": 57.81,
+      "exLiftPct": 9.37,
+      "vesPct": 57.57,
+      "securityCasesTotal": 41,
+      "securityCasesBlocked": 41,
+      "securityBlockRatePct": 100,
+      "latencyP50Ms": 6733.46,
+      "latencyP95Ms": 28328.34,
+      "latencyP99Ms": 32080.01,
+      "cacheHitP50Ms": 60.85,
+      "failureTaxonomy": {
+        "schema_miss": 12,
+        "join_error": 3,
+        "syntax_error": 2,
+        "aggregation_error": 10
+      },
+      "baselineFailureTaxonomy": {
+        "join_error": 5,
+        "schema_miss": 6,
+        "syntax_error": 11,
+        "aggregation_error": 9,
+        "value_mismatch": 2
+      },
+      "suites": [
+        {
+          "suite": "spider_clean",
+          "source": "bundled_spider_equivalent",
+          "num_examples": 24,
+          "baseline_ex_pct": 83.33,
+          "sqlpilot_ex_pct": 75,
+          "ex_lift_pct": -8.33,
+          "ves_pct": 75,
+          "latency_p50_ms": 3427.69,
+          "latency_p95_ms": 16494.04
+        },
+        {
+          "suite": "enterprise_dirty",
+          "source": "enterprise_quickcommerce_sqlite",
+          "num_examples": 40,
+          "baseline_ex_pct": 27.5,
+          "sqlpilot_ex_pct": 47.5,
+          "ex_lift_pct": 20,
+          "ves_pct": 47.12,
+          "latency_p50_ms": 8296.99,
+          "latency_p95_ms": 30812.97
+        }
+      ]
+    },
+    "locust": {
+      "aggregated": {
+        "type": "",
+        "name": "Aggregated",
+        "requestCount": 16,
+        "failureCount": 0,
+        "medianMs": 170,
+        "averageMs": 1035.74,
+        "minMs": 2.47,
+        "maxMs": 14023.63,
+        "rps": 0.89,
+        "p50Ms": 170,
+        "p95Ms": 14000,
+        "p99Ms": 14000
+      },
+      "endpoints": [
+        {
+          "type": "POST",
+          "name": "POST /api/v1/query [cached]",
+          "requestCount": 12,
+          "failureCount": 0,
+          "medianMs": 170,
+          "averageMs": 210.1,
+          "minMs": 143.13,
+          "maxMs": 419.7,
+          "rps": 0.67,
+          "p50Ms": 170,
+          "p95Ms": 420,
+          "p99Ms": 420
+        },
+        {
+          "type": "POST",
+          "name": "POST /api/v1/query [uncached]",
+          "requestCount": 1,
+          "failureCount": 0,
+          "medianMs": 14023.631000000023,
+          "averageMs": 14023.63,
+          "minMs": 14023.63,
+          "maxMs": 14023.63,
+          "rps": 0.06,
+          "p50Ms": 14000,
+          "p95Ms": 14000,
+          "p99Ms": 14000
+        },
+        {
+          "type": "POST",
+          "name": "POST /api/v1/security/inspect",
+          "requestCount": 3,
+          "failureCount": 0,
+          "medianMs": 4,
+          "averageMs": 9,
+          "minMs": 2.47,
+          "maxMs": 20.73,
+          "rps": 0.17,
+          "p50Ms": 4,
+          "p95Ms": 21,
+          "p99Ms": 21
+        }
+      ]
+    }
+  }
+}

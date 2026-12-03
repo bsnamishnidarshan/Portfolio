@@ -1,0 +1,57 @@
+{
+  "capturedAt": "2026-12-03T15:53:35.479Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "items": [
+    {
+      "app": "QuickSim",
+      "route": "/",
+      "file": "/screenshots/quicksim-command-center.png",
+      "title": "Command Center Geo Map",
+      "captured": true,
+      "status": "existing"
+    },
+    {
+      "app": "QuickSim",
+      "route": "/optimizer",
+      "file": "/screenshots/quicksim-optimizer.png",
+      "title": "MILP Optimizer",
+      "captured": true,
+      "status": "existing"
+    },
+    {
+      "app": "QuickSim",
+      "route": "/benchmarks",
+      "file": "/screenshots/quicksim-benchmarks.png",
+      "title": "Benchmarks & Calibration",
+      "captured": true,
+      "status": "existing"
+    },
+    {
+      "app": "SQLPilot",
+      "route": "/",
+      "file": "/screenshots/sqlpilot-copilot.png",
+      "title": "Analytics Copilot",
+      "captured": true,
+      "status": "captured"
+    },
+    {
+      "app": "SQLPilot",
+      "route": "/security",
+      "file": "/screenshots/sqlpilot-security.png",
+      "title": "AST Security Sandbox",
+      "captured": true,
+      "status": "captured"
+    },
+    {
+      "app": "SQLPilot",
+      "route": "/benchmarks",
+      "file": "/screenshots/sqlpilot-benchmarks.png",
+      "title": "Eval Scorecard",
+      "captured": true,
+      "status": "captured"
+    }
+  ]
+}
