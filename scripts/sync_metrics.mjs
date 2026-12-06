@@ -126,6 +126,19 @@ function main() {
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, JSON.stringify(payload, null, 2) + "\n", "utf8");
 
+  const masterResumeSrc = path.join(WORKSPACE_ROOT, "Namish_Resume_Master.pdf");
+  const masterResumeDst = path.join(
+    PORTFOLIO_ROOT,
+    "public",
+    "resume",
+    "Namish_Resume_Master.pdf"
+  );
+  if (fs.existsSync(masterResumeSrc)) {
+    fs.mkdirSync(path.dirname(masterResumeDst), { recursive: true });
+    fs.copyFileSync(masterResumeSrc, masterResumeDst);
+    console.log(`[sync_metrics] Synced resume -> ${masterResumeDst}`);
+  }
+
   console.log(`[sync_metrics] Wrote ${outPath}`);
   console.log(
     `[sync_metrics] QuickSim: 10k speedup=${qsBenchmarks.results[0].speedup_x}x, ECE=${qsE2e.training.ece_before} -> ${qsE2e.training.ece_after}, Interactive RPS=${qsLocustInteractive.aggregated?.rps}`

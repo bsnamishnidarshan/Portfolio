@@ -34,12 +34,12 @@ export interface ScreenshotSpec {
 export const AUTHOR_PROFILE = {
   name: "B S Namish Nidarshan",
   degree: "B.Tech CSE, VIT Chennai (2024–2028)",
-  focus: "AI/ML, Data Science & SDE Internships",
-  location: "Chennai / Bengaluru / Open to Relocate",
+  focus: "AI/ML, Data Science, GenAI & SWE Internships",
+  location: "Chennai (Open to Bengaluru, Hyderabad, Pune, Mumbai, Remote)",
   email: "bsnamishnidarshan@gmail.com",
   github: "https://github.com/bsnamishnidarshan",
   linkedin: "https://linkedin.com/in/namishbs",
-  resumePath: "/resume/Namish_Resume.pdf",
+  resumePath: "/resume/Namish_Resume_Master.pdf",
 } as const;
 
 const qsBench10k = syncedMetrics.quicksim.benchmarks[0];
@@ -489,15 +489,23 @@ export const SQLPILOT_META = {
 };
 
 export const AUTONOMOUS_FORMULA_AC_META = {
-  name: "autonomous_formula_ac",
-  status: "Phase 1 Verified (In Progress)",
+  name: "FormulaAI (autonomous_formula_ac)",
+  status: "Phase 1 & 2 Verified (In Progress)",
   subtitle:
-    "Four-wheel nonlinear optimal control (CasADi + IPOPT) & hybrid ML racing stack for Assetto Corsa (Silverstone GP)",
+    "Real-time 333 Hz Assetto Corsa telemetry, nonlinear 4-wheel dynamics (Tier-1 4W & Tier-2 14-DOF), and acados/CasADi NMPC stack for Silverstone GP",
   highlights: [
-    "vJoy 0x222 64-bit actuator & fail-safe neutral-on-exit verified",
-    "CasADi 3.8.2 + IPOPT NLP solver smoke test verified (x* = 3.000000)",
-    "8/8 offline unit tests passing (ISO 8855 transforms, shared-memory torn-read guard, vJoy encoding)",
-    "Target benchmark: Assetto Corsa ks_silverstone/gp (tatuusfa1 & ks_ferrari_sf70h)",
+    "332.98 Hz Windows shared-memory telemetry (0.005 ms mean jitter across 19,979 frames; +0.999 coordinate correlation)",
+    "vJoy 0x222 control loop verified at 2.29–2.42 ms mean round-trip latency (< 2.9 ms P99)",
+    "Compiled acados (MinGW-w64 GCC + OSQP) SQP-RTI achieving 0.129 ms mean (0.200 ms P99) solve times",
+    "Phase 2 4-wheel nonlinear simulators (Tier1Full4W, Tier1QuasiStaticWheel4W, Tier2Simulator14DOF) passing 21/21 unit tests (< 2.0% Tier-1 vs Tier-2 error)",
   ],
-  stack: ["Python 3.12", "CasADi + IPOPT", "vJoy 0x222", "ctypes mmap (333 Hz)", "PyTorch", "pytest"],
+  stack: [
+    "Python 3.12",
+    "acados (OSQP)",
+    "CasADi + IPOPT",
+    "CMake + MinGW-w64",
+    "PyArrow",
+    "vJoy 0x222",
+    "pytest (21/21)",
+  ],
 };

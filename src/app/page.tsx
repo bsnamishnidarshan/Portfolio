@@ -13,19 +13,52 @@ import syncedMetrics from "@/data/synced_metrics.json";
 const STACK_GROUPS = [
   {
     label: "Systems & Compute",
-    items: ["Python 3.12", "Numba @njit", "SciPy HiGHS MILP", "CasADi + IPOPT", "Web Workers", "sql.js WASM"],
+    items: [
+      "Python 3.12",
+      "Numba @njit",
+      "SciPy HiGHS MILP",
+      "acados / CasADi / IPOPT",
+      "PyArrow",
+      "Web Workers",
+      "sql.js WASM",
+    ],
   },
   {
     label: "Backend & Data",
-    items: ["FastAPI (REST/WS/SSE)", "Redis Streams & Cache", "PostgreSQL", "SQLite FTS5", "sqlglot AST", "Locust"],
+    items: [
+      "FastAPI (REST/WS/SSE)",
+      "Redis Streams & Cache",
+      "PostgreSQL",
+      "SQLite FTS5",
+      "sqlglot AST",
+      "SQLAlchemy & Alembic",
+      "Docker & Prometheus",
+      "Locust",
+    ],
   },
   {
     label: "ML & Calibration",
-    items: ["LightGBM", "Isotonic Calibration", "PyTorch Quantile NN", "SHAP", "BM25 + bge-small-en", "MLflow"],
+    items: [
+      "PyTorch Quantile NN",
+      "LightGBM & Isotonic",
+      "Sentence-Transformers",
+      "BM25 & Hybrid RAG",
+      "SHAP & PSI/KS Drift",
+      "MLflow",
+    ],
   },
   {
     label: "Frontend & Testing",
-    items: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Recharts", "Leaflet", "Vitest", "Pytest", "Playwright"],
+    items: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Recharts & Leaflet",
+      "GitHub Actions CI/CD",
+      "Vitest & pytest",
+      "ruff, mypy & ESLint",
+    ],
   },
 ];
 
